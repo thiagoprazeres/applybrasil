@@ -5,35 +5,35 @@
         http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
   
   <url>
-    <loc>https://applybrasil.com.br/</loc>
+    <loc>https://applybrasil.com/</loc>
     <lastmod>2026-01-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   
   <url>
-    <loc>https://applybrasil.com.br/#servicos</loc>
+    <loc>https://applybrasil.com/#servicos</loc>
     <lastmod>2026-01-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   
   <url>
-    <loc>https://applybrasil.com.br/#sobre</loc>
+    <loc>https://applybrasil.com/#sobre</loc>
     <lastmod>2026-01-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   
   <url>
-    <loc>https://applybrasil.com.br/#depoimentos</loc>
+    <loc>https://applybrasil.com/#depoimentos</loc>
     <lastmod>2026-01-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   
   <url>
-    <loc>https://applybrasil.com.br/#contato</loc>
+    <loc>https://applybrasil.com/#contato</loc>
     <lastmod>2026-01-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>

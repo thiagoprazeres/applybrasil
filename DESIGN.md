@@ -99,4 +99,4 @@ Características:
 
 - Metatags de SEO, Open Graph e Twitter no `<head>` de `index.html`.
 - Dados estruturados `Organization` em JSON-LD.
-- Domínio canônico: `https://applybrasil.com.br/`.
+- Domínio canônico: `https://applybrasil.com/`.

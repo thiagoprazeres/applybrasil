@@ -17,7 +17,7 @@ Este repositório contém o site institucional da Apply Brasil. O conteúdo e os
 
 - As seções da página ficam em `<section>` com `id` dentro de `index.html`, na ordem: `hero`, `clientes`, `servicos`, `sobre`, `ia`, `depoimentos`, `contato`.
 - O marquee de clientes usa uma `<ul class="clientes-track">` com a lista de logos **duplicada**: a segunda metade tem `aria-hidden="true"` e `alt=""` para o loop infinito. Ao adicionar ou remover um cliente, altere as duas metades.
-- Metatags de SEO e Open Graph ficam no `<head>` de `index.html`. Use sempre o domínio `https://applybrasil.com.br/` nas URLs canônicas.
+- Metatags de SEO e Open Graph ficam no `<head>` de `index.html`. Use sempre o domínio `https://applybrasil.com/` nas URLs canônicas.
 
 ## Estilos e componentes
 

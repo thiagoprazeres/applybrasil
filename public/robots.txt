@@ -2,7 +2,7 @@ User-agent: *
 Allow: /
 
 # Sitemap location
-Sitemap: https://applybrasil.com.br/sitemap.xml
+Sitemap: https://applybrasil.com/sitemap.xml
 
 # Block common non-content paths
 Disallow: /admin/

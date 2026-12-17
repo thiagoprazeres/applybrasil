@@ -1,6 +1,6 @@
 # Apply Brasil
 
-Site institucional da Apply Brasil, consultoria de tecnologia e projetos digitais. A página apresenta serviços de computação em nuvem, cibersegurança, tráfego pago e automação com IA. [Acesse o site](https://applybrasil.com.br/).
+Site institucional da Apply Brasil, consultoria de tecnologia e projetos digitais. A página apresenta serviços de computação em nuvem, cibersegurança, tráfego pago e automação com IA. [Acesse o site](https://applybrasil.com/).
 
 O projeto usa HTML e TypeScript, com Vite para o build, Tailwind CSS 4 e daisyUI 5 para os estilos e GSAP para as animações. É um site estático de página única — todo o conteúdo fica em `index.html`.
 
